@@ -360,8 +360,8 @@ cp .env.example .env
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/bynaim/Agrishift-AI.git
-cd Agrishift-AI
+git clone https://github.com/naimNB/blackbox.git
+cd blackbox
 ```
 
 ### Step 2: Install Backend Dependencies
